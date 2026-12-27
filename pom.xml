@@ -5,7 +5,7 @@
     <groupId>com.rest4j</groupId>
     <artifactId>rest4j</artifactId>
 	<packaging>pom</packaging>
-	<version>1.2-ecwid-29</version>
+	<version>1.2-ecwid-30</version>
 	<url>https://code.google.com/p/rest4j/</url>
 	<scm>
 		<connection>
@@ -45,7 +45,7 @@
 	</developers>
 
 	<properties>
-		<spring.version>7.0.6</spring.version>
+		<spring.version>7.1.1</spring.version>
 		<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
 	</properties>
 	<parent>
